@@ -13,3 +13,4 @@ Advanced CV framework for production-ready applications.
 ```bash
 pip install -r requirements.txt
 ```
+<!-- Badge trigger 2 -->
